@@ -1,0 +1,20 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+body{
+min-height:100vh;display:flex;justify-content:center;align-items:center;
+background:linear-gradient(135deg,#1e3c72,#2a5298,#6dd5fa);
+background-size:300% 300%;animation:bg 10s ease infinite;padding:20px}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+.card{width:420px;background:rgba(255,255,255,.16);backdrop-filter:blur(14px);
+padding:30px;border-radius:20px;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+h1{text-align:center;margin-bottom:20px}
+form{display:flex;gap:10px}
+input{flex:1;padding:12px;border:none;border-radius:10px}
+button{padding:12px 18px;border:none;border-radius:10px;background:#ff9800;color:#fff;font-weight:700;cursor:pointer}
+button:hover{background:#fb8c00}
+.weather{text-align:center;margin-top:20px}
+.weather img{width:120px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.grid div{background:rgba(255,255,255,.15);padding:12px;border-radius:10px}
+.grid b{display:block}
+.error{margin-top:20px;background:#c62828;padding:12px;border-radius:10px;text-align:center}
